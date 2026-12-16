@@ -47,7 +47,17 @@ Evidence labels used throughout:
 | [21 — Oral history](21_ORAL_HISTORY_AND_INTERVIEWS/README.md) | Consent-based interviews and recordings |
 | [22 — Glossary and index](22_GLOSSARY_AND_KNOWLEDGE_INDEX/README.md) | Terminology, entities and cross-references |
 
-### Phase 2 — detailed research chapters\n\n- [Archaeological evidence and chronology](01_ORIGINS_AND_HISTORY/01_ARCHAEOLOGICAL_EVIDENCE_AND_CHRONOLOGY.md) — excavations, megalithic landscapes, site evidence and unresolved dating questions.\n- [Proto-Khasian comparative linguistics](02_LANGUAGE_AND_LINGUISTICS/01_PROTO_KHASIAN_COMPARATIVE_LINGUISTICS.md) — full-text synthesis of comparative reconstruction and limits of linguistic chronology.\n- [Khasi-language primary sources and print history](02_LANGUAGE_AND_LINGUISTICS/02_KHASI_LANGUAGE_PRIMARY_SOURCES_AND_PRINT_HISTORY.md) — Khasi Authors Society bibliography, historical grammars, dictionaries and local histories.\n\nFoundational documents: [Research methodology](RESEARCH_METHODOLOGY.md), [Source catalogue](SOURCES.md), [Contribution guide](CONTRIBUTING.md), [Progress tracker](RESEARCH_PROGRESS.md).
+### Phase 2 — detailed research chapters
+
+- [Archaeological evidence and chronology](01_ORIGINS_AND_HISTORY/01_ARCHAEOLOGICAL_EVIDENCE_AND_CHRONOLOGY.md) — excavations, megalithic landscapes, site evidence and unresolved dating questions.
+- [Proto-Khasian comparative linguistics](02_LANGUAGE_AND_LINGUISTICS/01_PROTO_KHASIAN_COMPARATIVE_LINGUISTICS.md) — full-text synthesis of comparative reconstruction and limits of linguistic chronology.
+- [Khasi-language primary sources and print history](02_LANGUAGE_AND_LINGUISTICS/02_KHASI_LANGUAGE_PRIMARY_SOURCES_AND_PRINT_HISTORY.md) — Khasi Authors Society bibliography, historical grammars, dictionaries and local histories.
+
+Foundational documents: [Research methodology](RESEARCH_METHODOLOGY.md), [Source catalogue](SOURCES.md), [Contribution guide](CONTRIBUTING.md), [Progress tracker](RESEARCH_PROGRESS.md), [Changelog](CHANGELOG.md), [Structured metadata guide](metadata/README.md).
+
+## Research traceability and structured metadata
+
+Material corrections and changes in interpretation are recorded in [CHANGELOG.md](CHANGELOG.md). Machine-readable source and glossary records are maintained under [metadata/](metadata/README.md), with schemas, templates and explicit rights, consent, language-variety and review-status fields. The initial structured source register covers Phase 2 entries 45–57; it is not yet a conversion of the entire bibliography.
 
 ## How to read the research
 
