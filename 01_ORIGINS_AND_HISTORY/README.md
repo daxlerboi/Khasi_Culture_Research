@@ -65,3 +65,4 @@ The history of the Khasi Hills cannot be separated from long-term relations with
 This is an initial synthesis based on scholarly abstracts, repository records and accessible article text, not a full archaeological survey or exhaustive reading of all cited works. Migration routes and dates remain hypotheses. Further work must add Khasi-authored historical scholarship, primary archival records, archaeological publications and consented oral-history materials.
 
 **Verification status:** WELL-DOCUMENTED for Austroasiatic affiliation; DISPUTED/ACTIVE RESEARCH for detailed migration models; REQUIRES VERIFICATION for a comprehensive archaeological chronology.
+\n\n## Detailed research chapters\n\n- [Archaeological evidence and chronology](01_ARCHAEOLOGICAL_EVIDENCE_AND_CHRONOLOGY.md) — excavation research, megalithic landscapes, site-specific evidence and open verification questions.\n
