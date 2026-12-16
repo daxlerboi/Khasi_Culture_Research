@@ -81,3 +81,9 @@ This is a curated starting bibliography for the first research batch. It is not 
 40. Khasi Authors Society, “Publications.” [Official bibliography](https://khasiauthorssociety.org/ka-seng-ka-don-artylli-ki-kot-journals-kiba-ka-ju-pynmih-tista-man-la-ka-snem/). Community-maintained bibliography of Khasi grammars and historical works.
 41. Bareh, Hamlet. “Khasi Literature: A Brief Survey of Its Century of Growth, 1841–1940.” [Digitised seminar volume](https://pahar.in/pahar/Books%20and%20Articles/Indian%20Subcontinent/1967%20A%20Common%20Perspective%20for%20North-East%20India--National%20Seminar%20on%20Hill%20People%20s.pdf#page=66).
 42. *Papers relating to the Disturbances in the Cossyah and Jynteeah-Hills* (1864). [Digitisation access lead](https://raiot.in/british-accounts-of-tirot-sing-kiang-nongbah-insurrections/). Colonial administrative compilation; use critically and verify the original edition.
+
+
+### Comparative Khasian linguistics
+
+43. Nagaraja, K. S., Paul Sidwell & Simon Greenhill (2013). “A Lexicostatistical Study of the Khasian Languages: Khasi, Pnar, Lyngngam, and War.” *Mon-Khmer Studies* 42, 1–11. [PDF](https://sealang.net/archives/mksj/pdf/MKSJ-42.1.pdf). Comparative lexical and phylogenetic analysis; model-based chronology should not be read as a direct migration date.
+44. *The Khasian Languages* (comparative volume). [ETH Zürich catalogue contents](https://toc.library.ethz.ch/objects/pdf03/z01_978-3-86288-914-3_01.pdf). Contents include phonological profiles of Standard Khasi, Pnar, Lyngngam and War, internal classification and Proto-Khasian reconstruction; inspect the full volume for bibliographic metadata and arguments.
