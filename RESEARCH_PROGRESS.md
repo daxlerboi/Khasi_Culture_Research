@@ -1,7 +1,7 @@
 # Research Progress Tracker
 
 **Last updated:** 16 December 2026  
-**Repository baseline:** inspected before first commit; empty public repository, default branch `main`.
+**Repository baseline:** newly created public repository on `main`; inspected again after the first publication batches on 16 December 2026.
 
 ## Completed in this batch
 
@@ -12,7 +12,9 @@
 - [x] Created an initial curated source catalogue.
 - [x] Added first-pass research notes on origins, linguistic classification, matriliny and governance.
 - [x] Published nine substantive Markdown files in the first repository batch.
-- [x] Marked the remaining topic areas as planned in the README; no empty placeholder chapters were created.
+- [x] Added initial research chapters for religion, folklore, festivals, music, clothing, food, architecture, indigenous knowledge, literature, geography, personalities, colonial history, contemporary society and regional communities.
+- [x] Added visual archive, map-data, oral-history and glossary governance documents.
+- [x] Rechecked the repository tree; all 22 numbered subject areas now have a substantive first chapter or an explicitly labelled archive framework.
 
 ## Research documents created
 
@@ -22,24 +24,24 @@
 | Language and linguistics | Initial synthesis | Add dialect-specific grammar, phonology and Khasi-authored linguistic sources |
 | Social structure | Initial synthesis | Add locality-specific kinship and inheritance variations |
 | Political systems | Initial synthesis | Compare Hima/Raid structures and current KHADC law |
-| Religion and spirituality | Not yet researched | Community-led and source-specific documentation |
-| Folklore and mythology | Not yet researched | Locate Khasi-language collections and consented oral sources |
-| Festivals | Not yet researched | Separate Khasi, Pnar and locality-specific calendars/practices |
-| Music and dance | Not yet researched | Instruments, terminology, recordings and rights |
-| Clothing and jewellery | Not yet researched | Museum/community visual records and regional variation |
-| Food and cuisine | Not yet researched | Community-authored recipes and foodways research |
-| Architecture and settlements | Not yet researched | Root bridges, megaliths, houses and settlement archaeology |
-| Indigenous knowledge | Not yet researched | Ecological knowledge, access protocols and consent |
-| Geography and territories | Not yet researched | Gazetteers, historical maps and community place names |
-| Literature and education | Not yet researched | Bibliography, newspapers, early print and author archive |
-| Historical personalities | Not yet researched | Primary records and independently corroborated biographies |
-| Colonial history | Not yet researched | British archives alongside Khasi perspectives |
-| Contemporary society | Not yet researched | Recent fieldwork, census and contemporary community sources |
-| Regional communities | Not yet researched | Community-specific classification and self-identification |
-| Visual archive | Not yet researched | Rights and metadata framework |
-| Maps and geographic data | Not yet researched | Coordinate provenance and restricted-site policy |
-| Oral history | Not yet researched | Consent forms, protocols and recording standards |
-| Glossary and index | Framework pending | Verified headwords and variety labels |
+| Religion and spirituality | Initial synthesis | Community-led and source-specific documentation; terminology and ritual protocols |
+| Folklore and mythology | Initial synthesis | Full-text review of Khasi folkloristics and consented oral sources |
+| Festivals | Initial synthesis | Locality-specific calendars and ritual variations |
+| Music and dance | Initial synthesis | Instrument makers, recordings, performance and rights |
+| Clothing and jewellery | Initial synthesis | Community/artisan validation and regional inventories |
+| Food and cuisine | Initial synthesis | Community recipes, plant foods and regional variation |
+| Architecture and settlements | Initial synthesis | Measured surveys, archaeological dating and village studies |
+| Indigenous knowledge | Initial synthesis | Consent-based fieldwork and ecological validation |
+| Geography and territories | Initial framework | Historical maps, gazetteers and community-verified boundaries |
+| Literature and education | Initial synthesis | Inspect primary editions, newspapers and Khasi-authored texts |
+| Historical personalities | Initial biographical index | Expand women, local leaders, writers and primary biographies |
+| Colonial history | Initial synthesis | Transcribe primary records and triangulate Khasi accounts |
+| Contemporary society | Initial research agenda | Fieldwork and current disaggregated evidence |
+| Regional communities | Initial synthesis | Community-led naming and locality-specific language data |
+| Visual archive | Policy established | Acquire rights-cleared, consented images |
+| Maps and geographic data | Policy established | Source-linked maps and community validation |
+| Oral history | Protocol established | Partner with narrators and collect explicit consent |
+| Glossary and index | Initial working glossary | Review every entry with dictionaries and speakers |
 
 ## Open verification issues
 
@@ -52,11 +54,12 @@
 
 ## Priority for next batch
 
-1. Deepen origins and language with full-text scholarly source review.
-2. Build a properly referenced Khasi kinship and matriliny chapter.
-3. Document customary institutions against current legislation and field studies.
-4. Begin colonial history and oral-history ethics.
-5. Add a machine-readable source metadata schema after fields are reviewed.
+1. Deepen origins, phonology and grammar through full-text review and Khasi linguist consultation.
+2. Expand social structure and governance with locality-specific field studies and current KHADC legislation.
+3. Develop detailed biographies and colonial chronology from Khasi-language histories and archival records.
+4. Research religion, festivals, instruments and foodways with community contributors.
+5. Add machine-readable source and glossary metadata with rights and consent fields.
+6. Begin consented oral-history collection; do not claim any interviews exist yet.
 
 ## Completion policy
 
