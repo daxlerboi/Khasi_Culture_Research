@@ -87,3 +87,32 @@ This is a curated starting bibliography for the first research batch. It is not 
 
 43. Nagaraja, K. S., Paul Sidwell & Simon Greenhill (2013). “A Lexicostatistical Study of the Khasian Languages: Khasi, Pnar, Lyngngam, and War.” *Mon-Khmer Studies* 42, 1–11. [PDF](https://sealang.net/archives/mksj/pdf/MKSJ-42.1.pdf). Comparative lexical and phylogenetic analysis; model-based chronology should not be read as a direct migration date.
 44. *The Khasian Languages* (comparative volume). [ETH Zürich catalogue contents](https://toc.library.ethz.ch/objects/pdf03/z01_978-3-86288-914-3_01.pdf). Contents include phonological profiles of Standard Khasi, Pnar, Lyngngam and War, internal classification and Proto-Khasian reconstruction; inspect the full volume for bibliographic metadata and arguments.
+
+
+## Phase 2 detailed research sources
+
+### Comparative Khasian linguistics
+
+45. Sidwell, Paul. 2014. “Proto-Khasian: An Emerging Reconstruction.” In *North East Indian Linguistics 6*, 149–163. Asia-Pacific Linguistics, Australian National University. [Open-access chapter PDF](https://openresearch-repository.anu.edu.au/server/api/core/bitstreams/518246ea-dc29-4212-a8be-4315e4e774c5/content). Full text reviewed for the detailed comparative chapter; reconstruction remains a scholarly model, not a direct migration record.
+46. Nagaraja, K. S., Paul Sidwell & Simon Greenhill. 2013. “A Lexicostatistical Study of the Khasian Languages: Khasi, Pnar, Lyngngam, and War.” *Mon-Khmer Studies* 42: 1–11. [ANU repository record](https://openresearch-repository.anu.edu.au/items/d3b8544d-2c81-43f5-9816-2667b70f8229) · [PDF](https://sealang.net/archives/mksj/pdf/MKSJ-42.1.pdf). Abstract and bibliographic record reviewed; full data tables and model settings remain to be examined.
+47. *The Khasian Languages*. [ETH Zürich catalogue contents PDF](https://toc.library.ethz.ch/objects/pdf03/z01_978-3-86288-914-3_01.pdf). Contents reviewed as a discovery record; obtain and read the full volume before citing detailed arguments.
+48. Ring, Hiram. 2026. “The Khasian Languages of Northeast India: Between, but Not Wholly of, South and Southeast Asia.” *Journal of Burma Studies* 30(1): 117–158. [DOI](https://doi.org/10.1353/JBS.2026.A996904). Abstract and bibliographic record reviewed; full-text argument review remains outstanding.
+
+### Archaeology and prehistory
+
+49. Mitri, Marco. 2009. *An Outline of the Neolithic Culture of Khasi-Jaintia Hills of Meghalaya, India*. British Archaeological Reports, South Asian Archaeology Series. ISBN 978-1-4073-0463-2. Bibliographic lead listed on the NEHU faculty profile; full text not yet reviewed.
+50. Mitri, Marco. 2015. “A Preliminary Report on the Excavation of the Neolithic Site at Law Nongthroh (Sohpet Bneng Hill), in Khasi Hills, Meghalaya.” *Man and Environment* 40(1): 33–42. Full excavation report required for chronology and artefact claims.
+51. Mitri, Marco & Dhiraj Neog. 2016. “Preliminary Report on the Excavations of Neolithic Sites from Khasi Hills Meghalaya.” *Ancient Asia*. [DOI](https://doi.org/10.5334/aa.119). Full paper required for site-specific interpretation.
+52. Mitri, Marco. 2019. “Exploring the Monumentality of Khasi Megaliths.” *Journal of Neolithic Archaeology*. [DOI](https://doi.org/10.12766/jna.2019S.12). Bibliographic lead; detailed argument review outstanding.
+53. Mitri et al. 2022. “Recent research on the Stone Jars of Northeast India: Evidence from East Jaintia Hills of Meghalaya.” *Archaeological Research in Asia* 31, 100393. [DOI](https://doi.org/10.1016/j.ara.2022.100393). Jaintia Hills-specific research; do not relabel the subject as exclusively Khasi.
+54. Mitri, Marco. 2024. *Megalithic Culture of Khasi-Jaintia Hills: An Ethno-Archaeological Perspective*. Research India Press. Bibliographic lead; full text required.
+
+### Khasi-language primary-source discovery
+
+55. Khasi Authors Society. “Publications.” [Official bibliography](https://khasiauthorssociety.org/ka-seng-ka-don-artylli-ki-kot-journals-kiba-ka-ju-pynmih-tista-man-la-ka-snem/). Catalogue reviewed for grammars, histories and dictionaries; individual editions and publication details still require verification.
+56. Shillong Digital Archives Directory. Thomas Jones to John Roberts, 8 September 1842. [Digitised archival record](https://sdad.omeka.net/items/show/15). Primary record of Jones's own correspondence; not a proxy for all Khasi perspectives.
+57. “The Materiality of the Sign in Khasi Oral Tradition: Derrida’s Linguistic Materialism.” [Springer article](https://link.springer.com/article/10.1007/s40961-022-00279-5). Secondary discussion relevant to print and oral tradition; check its cited primary sources before relying on specific chronology.
+
+### Source-use note for Phase 2
+
+The new chapters distinguish full-text reading, abstract review and bibliographic discovery. A work listed in the Khasi Authors Society catalogue or on a university profile is not treated as read. Full-text inspection, edition verification, community review and rights clearance remain explicit tasks.
