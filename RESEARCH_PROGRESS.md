@@ -11,6 +11,8 @@
 - [x] Added contribution, citation, consent and rights guidance.
 - [x] Created an initial curated source catalogue.
 - [x] Added first-pass research notes on origins, linguistic classification, matriliny and governance.
+- [x] Published nine substantive Markdown files in the first repository batch.
+- [x] Marked the remaining topic areas as planned in the README; no empty placeholder chapters were created.
 
 ## Research documents created
 
