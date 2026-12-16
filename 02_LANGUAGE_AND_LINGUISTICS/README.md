@@ -72,3 +72,4 @@ For future Khasi language technology, each text record should specify language v
 This document is an entry point, not a full grammar or dialect atlas. Some orthographic details currently rely on secondary discussion and a digitised missionary letter. Full-text review, Khasi-authored linguistic references and consultation with speakers from multiple localities are required.
 
 **Verification status:** WELL-DOCUMENTED for Austroasiatic affiliation and broad script chronology; REQUIRES VERIFICATION for detailed dialect inventory, grammar and lexicon.
+\n\n## Detailed research chapters\n\n- [Proto-Khasian and comparative linguistics](01_PROTO_KHASIAN_COMPARATIVE_LINGUISTICS.md) — comparative reconstruction, phonological evidence and limits of language-history models.\n- [Khasi-language primary sources and print history](02_KHASI_LANGUAGE_PRIMARY_SOURCES_AND_PRINT_HISTORY.md) — Khasi-authored grammars, histories, dictionaries and archival discovery priorities.\n
