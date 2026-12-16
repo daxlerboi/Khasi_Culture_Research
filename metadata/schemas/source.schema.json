@@ -1,0 +1,223 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/daxlerboi/Khasi_Culture_Research/blob/main/metadata/schemas/source.schema.json",
+  "title": "Khasi Culture Research source record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "citation",
+    "source_type",
+    "review_status",
+    "evidence_role",
+    "language_of_source",
+    "community_scope",
+    "rights_status",
+    "licence",
+    "ai_training_permission",
+    "consent_status",
+    "last_verified",
+    "notes"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^SRC-[0-9]{4,}$"
+    },
+    "citation": {
+      "type": "string",
+      "minLength": 1
+    },
+    "authors": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "year": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "minimum": 1,
+      "maximum": 3000
+    },
+    "title": {
+      "type": "string"
+    },
+    "publication": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "publisher": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "doi": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "uri"
+    },
+    "source_type": {
+      "type": "string",
+      "enum": [
+        "book",
+        "book_chapter",
+        "journal_article",
+        "thesis",
+        "archival_record",
+        "government_record",
+        "archaeological_report",
+        "dictionary",
+        "grammar",
+        "dataset",
+        "interview",
+        "recording",
+        "photograph",
+        "map",
+        "catalogue_record",
+        "other"
+      ]
+    },
+    "review_status": {
+      "type": "string",
+      "enum": [
+        "full_text",
+        "partial_text",
+        "abstract_only",
+        "catalogue_only",
+        "bibliographic_only",
+        "not_reviewed"
+      ]
+    },
+    "reviewed_extent": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "language_of_source": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "community_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "locality_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "evidence_role": {
+      "type": "string",
+      "enum": [
+        "primary_record",
+        "community_testimony",
+        "archaeological_report",
+        "linguistic_analysis",
+        "historical_analysis",
+        "secondary_analysis",
+        "catalogue_record",
+        "reference_work",
+        "dataset",
+        "other"
+      ]
+    },
+    "evidence_status": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "WELL-DOCUMENTED",
+        "ORAL TRADITION",
+        "DISPUTED",
+        "REQUIRES VERIFICATION",
+        "NOT_ASSESSED"
+      ]
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "public_domain_confirmed",
+        "open_licence_confirmed",
+        "permission_granted",
+        "all_rights_reserved",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "licence": {
+      "type": "string"
+    },
+    "ai_training_permission": {
+      "type": "string",
+      "enum": [
+        "permitted",
+        "prohibited",
+        "permission_required",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "consent_status": {
+      "type": "string",
+      "enum": [
+        "informed_consent_obtained",
+        "consent_not_required",
+        "consent_pending",
+        "consent_withdrawn",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "access_restrictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_language_notes": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "related_source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-[0-9]{4,}$"
+      }
+    },
+    "last_verified": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "string"
+    }
+  }
+}
