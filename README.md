@@ -28,24 +28,24 @@ Evidence labels used throughout:
 | [02 — Language and linguistics](02_LANGUAGE_AND_LINGUISTICS/README.md) | Khasian classification, dialects, scripts, literacy and documentation |
 | [03 — Social structure](03_SOCIAL_STRUCTURE/README.md) | Matriliny, clan, kinship, family and gender |
 | [04 — Political systems](04_POLITICAL_SYSTEMS/README.md) | Hima, Syiem, Dorbar, customary governance and Sixth Schedule |
-| 05 — Religion and spirituality (planned) | Indigenous traditions, cosmology and religious change  |
-| 06 — Folklore and mythology (planned) | Oral narratives, legends, proverbs and storytelling  |
-| 07 — Festivals (planned) | Festival histories and community-specific practices  |
-| 08 — Music and dance (planned) | Instruments, performance and contemporary music  |
-| 09 — Clothing and jewellery (planned) | Attire, textiles, adornment and craft  |
-| 10 — Food and cuisine (planned) | Ingredients, foodways and culinary knowledge  |
-| 11 — Architecture and settlements (planned) | Houses, villages, megaliths and living root bridges  |
-| 12 — Indigenous knowledge (planned) | Ecology, forests, agriculture and knowledge ethics  |
-| 13 — Geography and territories (planned) | Hills, rivers, Hima, Raid and place names  |
-| 14 — Literature and education (planned) | Print history, writers, education and archives  |
-| 15 — Historical personalities (planned) | Leaders, writers, artists and public figures  |
-| 16 — Colonial history (planned) | British expansion, resistance, missions and transformations  |
-| 17 — Contemporary society (planned) | Identity, urbanisation, youth, language and change  |
-| 18 — Regional communities (planned) | Khasi, Pnar, War, Bhoi, Lyngngam and related varieties  |
-| 19 — Visual archive (planned) | Rights-cleared images and descriptive metadata  |
-| 20 — Maps and geographic data (planned) | Geospatial sources, map layers and provenance  |
-| 21 — Oral history (planned) | Consent-based interviews and recordings  |
-| 22 — Glossary and index (planned) | Terminology, entities and cross-references  |
+| 05 — Religion and spirituality  | Indigenous traditions, cosmology and religious change  |
+| 06 — Folklore and mythology  | Oral narratives, legends, proverbs and storytelling  |
+| 07 — Festivals  | Festival histories and community-specific practices  |
+| 08 — Music and dance  | Instruments, performance and contemporary music  |
+| 09 — Clothing and jewellery  | Attire, textiles, adornment and craft  |
+| 10 — Food and cuisine  | Ingredients, foodways and culinary knowledge  |
+| 11 — Architecture and settlements  | Houses, villages, megaliths and living root bridges  |
+| 12 — Indigenous knowledge  | Ecology, forests, agriculture and knowledge ethics  |
+| 13 — Geography and territories  | Hills, rivers, Hima, Raid and place names  |
+| 14 — Literature and education  | Print history, writers, education and archives  |
+| 15 — Historical personalities  | Leaders, writers, artists and public figures  |
+| 16 — Colonial history  | British expansion, resistance, missions and transformations  |
+| 17 — Contemporary society  | Identity, urbanisation, youth, language and change  |
+| 18 — Regional communities  | Khasi, Pnar, War, Bhoi, Lyngngam and related varieties  |
+| 19 — Visual archive  | Rights-cleared images and descriptive metadata  |
+| 20 — Maps and geographic data  | Geospatial sources, map layers and provenance  |
+| 21 — Oral history  | Consent-based interviews and recordings  |
+| 22 — Glossary and index  | Terminology, entities and cross-references  |
 
 Foundational documents: [Research methodology](RESEARCH_METHODOLOGY.md), [Source catalogue](SOURCES.md), [Contribution guide](CONTRIBUTING.md), [Progress tracker](RESEARCH_PROGRESS.md).
 
@@ -63,4 +63,4 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before adding research. Correctio
 
 ## Current status
 
-The repository was inspected on 16 December 2026 and found to be newly created and empty. The first commit establishes research governance and a first evidence-led batch. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for scope and outstanding work.
+The repository was inspected on 16 December 2026. It now contains foundational research chapters across the 18 subject domains and supporting archive policies. These are initial, expandable syntheses rather than a completed encyclopaedia. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for remaining verification and fieldwork. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for scope and outstanding work.
