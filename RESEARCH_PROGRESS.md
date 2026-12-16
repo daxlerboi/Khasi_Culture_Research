@@ -1,9 +1,9 @@
 # Research Progress Tracker
 
-**Last updated:** 16 December 2026  
+**Last updated:** 16 December 2026 — Phase 2 update  
 **Repository baseline:** newly created public repository on `main`; inspected again after the first publication batches on 16 December 2026.
 
-## Completed in this batch
+## Phase 2 — detailed research expansion\n\n- [x] Reviewed the full text of Paul Sidwell's 2014 chapter, “Proto-Khasian: An Emerging Reconstruction,” and added a detailed comparative linguistics chapter.\n- [x] Reviewed the Khasi Authors Society's published bibliography and catalogued Khasi-language grammar, history and dictionary discovery leads without claiming the books have been read.\n- [x] Added a detailed primary-source and print-history chapter, including the Shillong Digital Archives record of Thomas Jones's 1842 letter.\n- [x] Added an archaeological evidence chapter based on the NEHU Department of History research and publication record, distinguishing excavation bibliographic leads from fully reviewed excavation reports.\n- [x] Added three detailed chapters and linked them from the repository navigation and topic overviews.\n- [x] Expanded the source catalogue with Phase 2 linguistic, archaeological and Khasi-language primary-source entries.\n\n## Phase 2 reading status\n\n| Source | Review completed | Still required |\n|---|---|---|\n| Sidwell (2014), Proto-Khasian | Full chapter reviewed | Compare with later monograph and field data |\n| Nagaraja, Sidwell & Greenhill (2013) | Abstract and bibliographic record reviewed | Full paper, data tables and model settings |\n| The Khasian Languages | Table of contents reviewed | Full monograph and detailed citation by page |\n| Ring (2026) | Abstract and bibliographic record reviewed | Publisher full text and argument review |\n| Khasi Authors Society bibliography | Catalogue page reviewed | Locate original editions and inspect title pages and contents |\n| NEHU archaeology publication profile | Research and publication list reviewed | Obtain excavation reports and examine dates, contexts and artefacts |\n| Thomas Jones letter (1842) | Archive record identified | Transcribe and contextualise full document alongside Khasi sources |\n\n## Completed in this batch
 
 - [x] Inspected repository metadata and confirmed empty initial state.
 - [x] Established project scope and navigation.
