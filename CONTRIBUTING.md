@@ -43,6 +43,12 @@ Use stable URLs, DOI links, catalogue records or archival identifiers. Add page 
 
 Obtain informed consent before recording or publishing. Explain the public nature of GitHub, long-term storage, possible translation and any proposed AI use. Record the interview language, date, locality, interviewer, transcriber, translator, consent scope and access restrictions. Never upload private contact details or identifying information without permission.
 
+## Structured metadata and change history
+
+When adding a source or glossary entry, follow [the metadata guide](metadata/README.md). Use the JSON templates and validate records against the matching schema. Keep the human-readable citation in `SOURCES.md` as well as the machine-readable record. Record unknown rights, licence, consent or AI-training permissions as `unknown`; do not infer permission from public access. Preserve language-variety and locality distinctions, and never publish restricted community knowledge without appropriate authority and consent.
+
+For material corrections or changes in interpretation, add a dated entry to [CHANGELOG.md](CHANGELOG.md) explaining what changed and why. Do not silently overwrite consequential claims.
+
 ## Review
 
 Pull requests should explain:
