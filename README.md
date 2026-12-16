@@ -28,24 +28,24 @@ Evidence labels used throughout:
 | [02 — Language and linguistics](02_LANGUAGE_AND_LINGUISTICS/README.md) | Khasian classification, dialects, scripts, literacy and documentation |
 | [03 — Social structure](03_SOCIAL_STRUCTURE/README.md) | Matriliny, clan, kinship, family and gender |
 | [04 — Political systems](04_POLITICAL_SYSTEMS/README.md) | Hima, Syiem, Dorbar, customary governance and Sixth Schedule |
-| 05 — Religion and spirituality  | Indigenous traditions, cosmology and religious change  |
-| 06 — Folklore and mythology  | Oral narratives, legends, proverbs and storytelling  |
-| 07 — Festivals  | Festival histories and community-specific practices  |
-| 08 — Music and dance  | Instruments, performance and contemporary music  |
-| 09 — Clothing and jewellery  | Attire, textiles, adornment and craft  |
-| 10 — Food and cuisine  | Ingredients, foodways and culinary knowledge  |
-| 11 — Architecture and settlements  | Houses, villages, megaliths and living root bridges  |
-| 12 — Indigenous knowledge  | Ecology, forests, agriculture and knowledge ethics  |
-| 13 — Geography and territories  | Hills, rivers, Hima, Raid and place names  |
-| 14 — Literature and education  | Print history, writers, education and archives  |
-| 15 — Historical personalities  | Leaders, writers, artists and public figures  |
-| 16 — Colonial history  | British expansion, resistance, missions and transformations  |
-| 17 — Contemporary society  | Identity, urbanisation, youth, language and change  |
-| 18 — Regional communities  | Khasi, Pnar, War, Bhoi, Lyngngam and related varieties  |
-| 19 — Visual archive  | Rights-cleared images and descriptive metadata  |
-| 20 — Maps and geographic data  | Geospatial sources, map layers and provenance  |
-| 21 — Oral history  | Consent-based interviews and recordings  |
-| 22 — Glossary and index  | Terminology, entities and cross-references  |
+| [05 — Religion and spirituality](05_RELIGION_AND_SPIRITUALITY/README.md) | Indigenous traditions, cosmology and religious change |
+| [06 — Folklore and mythology](06_FOLKLORE_AND_MYTHOLOGY/README.md) | Oral narratives, legends, proverbs and storytelling |
+| [07 — Festivals](07_FESTIVALS_AND_CELEBRATIONS/README.md) | Festival histories and community-specific practices |
+| [08 — Music and dance](08_MUSIC_AND_DANCE/README.md) | Instruments, performance and contemporary music |
+| [09 — Clothing and jewellery](09_CLOTHING_AND_JEWELLERY/README.md) | Attire, textiles, adornment and craft |
+| [10 — Food and cuisine](10_FOOD_AND_CUISINE/README.md) | Ingredients, foodways and culinary knowledge |
+| [11 — Architecture and settlements](11_ARCHITECTURE_AND_SETTLEMENTS/README.md) | Houses, villages, megaliths and living root bridges |
+| [12 — Indigenous knowledge](12_INDIGENOUS_KNOWLEDGE/README.md) | Ecology, forests, agriculture and knowledge ethics |
+| [13 — Geography and territories](13_GEOGRAPHY_AND_TERRITORIES/README.md) | Hills, rivers, Hima, Raid and place names |
+| [14 — Literature and education](14_LITERATURE_AND_EDUCATION/README.md) | Print history, writers, education and archives |
+| [15 — Historical personalities](15_HISTORICAL_PERSONALITIES/README.md) | Leaders, writers, artists and public figures |
+| [16 — Colonial history](16_COLONIAL_HISTORY/README.md) | British expansion, resistance, missions and transformations |
+| [17 — Contemporary society](17_CONTEMPORARY_KHASI_SOCIETY/README.md) | Identity, urbanisation, youth, language and change |
+| [18 — Regional communities](18_REGIONAL_COMMUNITIES/README.md) | Khasi, Pnar, War, Bhoi, Lyngngam and related varieties |
+| [19 — Visual archive](19_PHOTOGRAPHS_AND_VISUAL_ARCHIVE/README.md) | Rights-cleared images and descriptive metadata |
+| [20 — Maps and geographic data](20_MAPS_AND_GEOGRAPHICAL_DATA/README.md) | Geospatial sources, map layers and provenance |
+| [21 — Oral history](21_ORAL_HISTORY_AND_INTERVIEWS/README.md) | Consent-based interviews and recordings |
+| [22 — Glossary and index](22_GLOSSARY_AND_KNOWLEDGE_INDEX/README.md) | Terminology, entities and cross-references |
 
 Foundational documents: [Research methodology](RESEARCH_METHODOLOGY.md), [Source catalogue](SOURCES.md), [Contribution guide](CONTRIBUTING.md), [Progress tracker](RESEARCH_PROGRESS.md).
 
@@ -63,4 +63,4 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md) before adding research. Correctio
 
 ## Current status
 
-The repository was inspected on 16 December 2026. It now contains foundational research chapters across the 18 subject domains and supporting archive policies. These are initial, expandable syntheses rather than a completed encyclopaedia. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for remaining verification and fieldwork. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for scope and outstanding work.
+The repository was inspected on 16 December 2026. It now contains foundational research chapters across the 18 subject domains and supporting archive policies. These are initial, expandable syntheses rather than a completed encyclopaedia. See [RESEARCH_PROGRESS.md](RESEARCH_PROGRESS.md) for remaining verification, fieldwork, scope and outstanding work.
