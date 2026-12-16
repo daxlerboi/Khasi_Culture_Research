@@ -1,0 +1,138 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/daxlerboi/Khasi_Culture_Research/blob/main/metadata/schemas/glossary.schema.json",
+  "title": "Khasi Culture Research glossary record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "term",
+    "language_variety",
+    "orthography",
+    "definition",
+    "usage_notes",
+    "community_scope",
+    "locality_scope",
+    "source_ids",
+    "validation_status",
+    "rights_status",
+    "ai_training_permission",
+    "last_reviewed"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^GLS-[0-9]{4,}$"
+    },
+    "term": {
+      "type": "string",
+      "minLength": 1
+    },
+    "variants": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "language_variety": {
+      "type": "string",
+      "minLength": 1
+    },
+    "language_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "orthography": {
+      "type": "string"
+    },
+    "definition": {
+      "type": "string"
+    },
+    "usage_notes": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "community_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "locality_scope": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "grammatical_category": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "pronunciation_ipa": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^SRC-[0-9]{4,}$"
+      }
+    },
+    "contributor_attribution": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "validation_status": {
+      "type": "string",
+      "enum": [
+        "not_reviewed",
+        "speaker_reviewed",
+        "community_reviewed",
+        "disputed",
+        "requires_verification"
+      ]
+    },
+    "rights_status": {
+      "type": "string",
+      "enum": [
+        "public_domain_confirmed",
+        "open_licence_confirmed",
+        "permission_granted",
+        "all_rights_reserved",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "ai_training_permission": {
+      "type": "string",
+      "enum": [
+        "permitted",
+        "prohibited",
+        "permission_required",
+        "unknown",
+        "not_applicable"
+      ]
+    },
+    "access_restrictions": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "last_reviewed": {
+      "type": "string",
+      "format": "date"
+    }
+  }
+}
