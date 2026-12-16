@@ -42,3 +42,42 @@ This is a curated starting bibliography for the first research batch. It is not 
 - The SOAS thesis URL above should be inspected for author, title page and date before being converted into a complete formal citation.
 - Older ethnographies and colonial sources are historically valuable but must be contextualised and compared with Khasi-authored scholarship and community testimony.
 - No source listed here is automatically licensed for redistribution or AI training.
+
+
+## Additional research sources added in the second batch
+
+### Religion, folklore and oral tradition
+
+19. Stegmiller, P. F. (1921). “The religious life of the Khasi.” *Anthropos* 16, 407–441. [Yale HRAF record](https://ehrafworldcultures.yale.edu/cultures/ar07/documents/002). Historical missionary ethnography; interpret critically.
+20. Kharmawphlang, Desmond L. (2016). *Essays in Khasi Folkloristics*. Shillong: Ri Khasi Book Agency. [NEHU library catalogue](https://library.nlumeg.ac.in/cgi-bin/koha/opac-ISBDdetail.pl?biblionumber=873). Khasi folkloristics monograph; contents catalogue used as discovery record.
+21. Syiem, Esther (2011). *The Oral Discourse in Khasi Folk Narrative*. [NEHU library catalogue](https://library.nlumeg.ac.in/bib/888). Khasi-authored study of oral discourse and narrative.
+22. Wahlang, Caroline (2025). “From voice to verse: Exploring Khasi origins in U Jespil Syiem’s oral account.” [DOI](https://doi.org/10.33545/26648679.2025.v7.i2a.180). Interpretive article; compare with other community tellings.
+23. “The Materiality of the Sign in Khasi Oral Tradition.” [Springer article](https://link.springer.com/article/10.1007/s40961-022-00279-5). Includes discussion of Hynniew Trep Hynniew Skum; treat as analysis of an oral/religious narrative, not archaeological proof.
+
+### Festivals, music, clothing and craft
+
+24. Meghalaya Department of Arts and Culture, “Khasi Festival.” [Official source](https://www.megartsculture.gov.in/festivals-khasi.html). Official description of Khasi dances, festival instruments and ceremonial costume.
+25. NCERT, *North East India* resource, festivals and dances. [PDF](https://www.ncert.nic.in/cncl/resources/continuing_education/ncert/new/north_east_india.pdf#page=82). Distinguishes Khasi festivals from Jaintia Behdeinkhlam.
+26. Marak, Queenbala & Sarit K. Chaudhuri, eds. (2020). *The Cultural Heritage of Meghalaya*. Routledge. [Publisher page](https://www.routledge.com/The-Cultural-Heritage-of-Meghalaya/Marak-Chaudhuri/p/book/9781003048336). Includes chapters on Khasi music, rare instruments, political institutions, sacred groves and Bhoi ethnomedicinal practices.
+27. IGNCA, “Textiles of Meghalaya.” [Institutional resource](https://ignca.gov.in/divisionss/janapada-sampada/northeastern-regional-centre/textiles-of-meghalaya/). Documents clothing across communities; some descriptions reflect the date and scope of the field record.
+28. Government of Meghalaya, “Culture & Heritage,” East Khasi Hills. [Official district portal](https://eastkhasihills.gov.in/culture/).
+29. “Meat-based ethnic delicacies of Meghalaya state in Eastern Himalaya: preparation methods and significance.” *Journal of Ethnic Foods* 5(4), 2018, 267–271. [DOI](https://doi.org/10.1016/j.jef.2018.11.004). Multi-community survey; do not attribute all dishes exclusively to Khasi people.
+
+### Architecture, ecology and territory
+
+30. UNESCO World Heritage Centre, “Jingkieng jri: Living Root Bridge Cultural Landscapes.” [Tentative List entry](https://whc.unesco.org/en/tentativelists/6606). Describes living root bridges as community-grown Khasi cultural landscapes.
+31. World Bank (2025). “Restoring the Environment and Helping Communities in Meghalaya.” [Feature](https://www.worldbank.org/en/news/feature/2025/05/06/restoring-the-environment-and-helping-communities-in-meghalaya). Contemporary restoration and community infrastructure account.
+32. Jeunesse, Christian et al. (2026). “An Unusual Example of Megalithic Architecture: The Megalithic Bridges of the Kingdom of Jaiñtia.” [DOI](https://doi.org/10.34780/zp9ecf13). Archaeological study of Jaintia structures; not to be relabelled Khasi.
+33. Meitei, A. M. & Marak, Q. (2013). “A Study on Megalithic Burial Stones from Jaintia Hills, Meghalaya.” [PDF](https://www.mukpublications.com/resources/vol.13-2-8.pdf). Ethnoarchaeological study of Jaintia megalithic forms.
+34. Bhattacharjee, S. (2024). “Indigenous Nature Conservation in Meghalaya: Environmental and Religious Dimensions of Tribal Land Ownership Among the Khasi Community.” [Open-access chapter](https://link.springer.com/chapter/10.1007/978-981-97-3933-2_5).
+35. “Not a Single Leaf Is Meant to be Taken With You” (2026). [Wiley DOI](https://doi.org/10.1002/inc3.70065). Field-based study of Mawphlang Sacred Forest.
+36. Meghalaya Forest Department, “Sacred Groves.” [Inventory resource](https://fms-megforest.xenovex.com/research/sacred-groves/). Administrative inventory portal; check source volumes and dates.
+
+### Colonial history, personalities and Khasi print
+
+37. May, Andrew J. (2014). “Homo in Nubibus: Altitude, Colonisation and Political Order in the Khasi Hills of Northeast India.” *Journal of Imperial and Commonwealth History* 42(1), 41–60. [DOI](https://doi.org/10.1080/03086534.2013.826458).
+38. West Khasi Hills District, “Culture & Heritage.” [Official portal](https://westkhasihills.gov.in/culture-heritage/). Official memorial and biographical chronology for U Tirot Sing; compare with primary sources.
+39. Bareh, Hamlet (1985). *U Syiem Tirot Sing ka Hima Nongkhlaw bad ki para syiem ki hima Khasi, 1826–1834*. [Open Library catalogue](https://openlibrary.org/books/OL3011871M/U_syiem_Tirot_Sing_ka_Hima_Nongkhlaw_bad_ki_para_syiem_ki_hima_Khasi_1826-1834). Khasi-language historical work; full text needs inspection.
+40. Khasi Authors Society, “Publications.” [Official bibliography](https://khasiauthorssociety.org/ka-seng-ka-don-artylli-ki-kot-journals-kiba-ka-ju-pynmih-tista-man-la-ka-snem/). Community-maintained bibliography of Khasi grammars and historical works.
+41. Bareh, Hamlet. “Khasi Literature: A Brief Survey of Its Century of Growth, 1841–1940.” [Digitised seminar volume](https://pahar.in/pahar/Books%20and%20Articles/Indian%20Subcontinent/1967%20A%20Common%20Perspective%20for%20North-East%20India--National%20Seminar%20on%20Hill%20People%20s.pdf#page=66).
+42. *Papers relating to the Disturbances in the Cossyah and Jynteeah-Hills* (1864). [Digitisation access lead](https://raiot.in/british-accounts-of-tirot-sing-kiang-nongbah-insurrections/). Colonial administrative compilation; use critically and verify the original edition.
