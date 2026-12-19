@@ -57,7 +57,7 @@ Foundational documents: [Research methodology](RESEARCH_METHODOLOGY.md), [Source
 
 ## Research traceability and structured metadata
 
-Material corrections and changes in interpretation are recorded in [CHANGELOG.md](CHANGELOG.md). Machine-readable source and glossary records are maintained under [metadata/](metadata/README.md), with schemas, templates and explicit rights, consent, language-variety and review-status fields. The initial structured source register covers Phase 2 entries 45–57; it is not yet a conversion of the entire bibliography.
+Material corrections and changes in interpretation are recorded in [CHANGELOG.md](CHANGELOG.md). Machine-readable source and glossary records are maintained under [metadata/](metadata/README.md), with schemas, templates and explicit rights, consent, language-variety and review-status fields. The structured source register now covers all 57 bibliography entries. Entries 1–44 are marked `bibliographic_only` because they were converted from catalogue citations rather than independently reviewed.
 
 ## How to read the research
 
