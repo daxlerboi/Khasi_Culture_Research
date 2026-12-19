@@ -19,8 +19,9 @@
 - [x] Seeded `metadata/sources.jsonl` with structured records for Phase 2 sources 45–57; review depth and unresolved permissions are explicit.
 - [x] Created an empty `metadata/glossary.jsonl` so unverified terms are not populated speculatively.
 - [x] Linked the changelog and metadata guide from the root README and added contributor instructions.
-- [ ] Convert the remaining source catalogue entries (1–44) into structured records.
-- [ ] Validate all JSONL records against the schemas and add automated validation to future contributions.
+- [x] Convert bibliography entries 1–44 into structured records, retaining `bibliographic_only` status and explicit verification limitations.
+- [x] Add a repeatable JSON Schema validator and GitHub Actions workflow for source/glossary JSONL, duplicate IDs and source references.
+- [ ] Review and enrich each of the 57 source records against the original publication or catalogue record; conversion is not verification.
 - [ ] Add structured metadata to photographs, maps, audio and consented oral-history assets before publication.
 
 ## Phase 2 reading status
