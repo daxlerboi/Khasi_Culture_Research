@@ -4,6 +4,16 @@ This file records material changes to the research archive, including additions,
 
 The entries below are a retrospective baseline reconstructed from the repository's research tracker and current documents. Earlier changes may not be exhaustively represented.
 
+## [0.4.0] — 2026-12-19
+
+### Added
+- Converted bibliography entries 1–44 into structured source records, bringing the JSONL register to 57 records.
+- Added a local JSON Schema validation script and GitHub Actions workflow for source/glossary metadata, duplicate IDs and source-reference integrity.
+
+### Methodology
+- Entries 1–44 are explicitly marked `bibliographic_only`; metadata conversion does not imply that the source has been read or independently verified.
+- Rights, licence and AI-training permissions remain unknown unless separately established.
+
 ## [0.3.0] — 2026-12-16
 
 ### Added

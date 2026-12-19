@@ -8,7 +8,7 @@ This directory provides a machine-readable companion to the human-readable resea
 - `schemas/glossary.schema.json` — JSON Schema for glossary records.
 - `templates/source.template.json` — blank source-record template.
 - `templates/glossary.template.json` — blank glossary-record template.
-- `sources.jsonl` — one JSON source record per line. The initial seed covers Phase 2 catalogue entries 45–57.
+- `sources.jsonl` — one JSON source record per line, covering bibliography entries 1–57. Entries 1–44 were converted from the human-readable catalogue and deliberately marked `bibliographic_only` pending individual verification.
 - `glossary.jsonl` — one JSON glossary record per line. It is initially empty; do not seed it with unverified definitions.
 
 ## Format rules
@@ -32,7 +32,7 @@ Evidence status for claims and synthesis documents should use the repository's e
 
 1. Assign the next unused `SRC-` ID.
 2. Copy `templates/source.template.json` and fill every required field.
-3. Validate the object against `schemas/source.schema.json`.
+3. Validate the object against `schemas/source.schema.json` by running `python scripts/validate_metadata.py` (also enforced by GitHub Actions).
 4. Append it as one line to `sources.jsonl`.
 5. Add/update the human-readable citation in `SOURCES.md`.
 6. Update `RESEARCH_PROGRESS.md` if review status or a research priority changes.
@@ -49,4 +49,4 @@ Evidence status for claims and synthesis documents should use the repository's e
 
 ## Current limitations
 
-The initial `sources.jsonl` is a Phase 2 seed, not a complete machine-readable conversion of all 57 bibliography entries. Unknown permissions are explicitly left unknown. The glossary register is empty pending sourced, variety-specific and reviewable entries.
+The source register now contains all 57 bibliography entries. Entries 1–44 are structured transcriptions of the existing bibliography, not newly verified research; their review status is `bibliographic_only` and permissions remain unknown. Entries 45–57 retain their individual review-depth records. The glossary register remains empty pending sourced, variety-specific and reviewable entries.
